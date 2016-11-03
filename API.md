@@ -59,13 +59,13 @@ Body
 ```json
 Response 201 (application/json)
 
-    {
-      "_id": "008b04e1-cb30-44c5-8514-7fd151328406",
-      "name": "first-tenant",
-      "profile": {
-        "phoneNumber": "900-900-9000",
-        "email": "first-tenant@abc.com"
-      },
-      "description": "a demo tenant"
-    }
+{
+  "_id": "008b04e1-cb30-44c5-8514-7fd151328406",
+  "name": "first-tenant",
+  "profile": {
+    "phoneNumber": "900-900-9000",
+    "email": "first-tenant@abc.com"
+  },
+  "description": "a demo tenant"
+}
 ```
