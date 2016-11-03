@@ -42,7 +42,7 @@ Request (application/json)
 
 Header
 
-    Authorization: Bearer {Token}
+    Authorization: Bearer {{Token}}
 
 Body
     
